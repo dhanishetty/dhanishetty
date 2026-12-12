@@ -2,9 +2,7 @@
 
 **Software Engineer — Azure cloud, reliability engineering, security governance, and applied AI.**
 
-I build and operate Azure services at Microsoft, working through BrickRed Systems: on-call incident response and reliability work for a large-scale data platform, and infrastructure work on Azure Chaos Studio. Recent results: cut regional health-validation costs by ~70%, and eliminated stored credentials from deployment workloads by moving them to managed identities.
-
-10+ years of engineering across automotive and aerospace product development, now working full-time on Azure cloud, DevOps and reliability engineering. Outside work I build end-to-end Azure and AI projects, listed below.
+Azure Cloud and Site Reliability Engineer at Microsoft with 1.5+ years of experience building, operating, and shipping production services, following a career transition from automotive and aerospace engineering. On-call owner for a large-scale data pipeline platform. Reduced regional health-validation costs by ~70%, enabled Azure Chaos Studio in a new region (UAE North), and automated remediation of security findings using Azure Policy. Core strengths include incident response, observability (KQL, OpenTelemetry), infrastructure as code (Bicep/ARM), and Azure DevOps CI/CD.
 
 ---
 
